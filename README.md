@@ -10,6 +10,24 @@ Welcome to my **Hack The Box (HTB) write-ups repository**, a comprehensive colle
 
 ## 📂 Repository Structure
 
+| **Machines** | Difficulty | Type | Exploitation Techniques |
+|:---|:---:|:---|:---|
+| Artificial | Easy | Linux | TensorFlow model upload RCE, Backrest/Restic privesc |
+| BoardLight | Easy | Linux | CVE-2023-30253 |
+| Canvas | Medium | Linux | Web app exploitation, LFI, SQLi |
+| CodePartTwo | Easy | Linux | js2py sandbox escape (CVE-2024-28397), npbackup-cli sudo |
+| Conversor | Easy | Linux | XSLT injection, needrestart privesc (CVE-2024-48990) |
+| Curling | Medium | Linux | Network exploitation |
+| Editor | Easy | Windows | Password attacks |
+| Eternal-Loop | Hard | Linux | Privilege escalation |
+| Expressway | Easy | Linux | IKE/IPsec PSK cracking, hostname sudo bypass |
+| Fluffy | Easy | Windows | AD enumeration, shadow credentials, ESC16 |
+| Outbound | Easy | Linux | Roundcube RCE (CVE-2025-49113), Below privesc (CVE-2025-27591) |
+| Planning | Easy | Linux | Grafana RCE (CVE-2024-9264), Crontab UI privesc |
+| Soulmate | Easy | Linux | CrushFTP bypass (CVE-2025-31161), Erlang SSH root |
+| … | … | … | … |
+| Triangles | Hard | Linux | Advanced pivoting & post-exploitation |
+
 | **Challenges** | Name | Description |
 |:---|:---|:---|
 | 0ld is g0ld | Linux challenge | Beginner-friendly CTF |
@@ -20,25 +38,7 @@ Welcome to my **Hack The Box (HTB) write-ups repository**, a comprehensive colle
 | … | … | … |
 | Under Construction | Various | Placeholder for future challenges |
 
-> ⚡ *Note:* Each challenge folder contains **step-by-step write-ups, screenshots, and supporting files**.
-
-| **Machines** | Difficulty | Type | Exploitation Techniques |
-|:---|:---:|:---|:---|
-| BoardLight | Easy | Linux | CVE-2023-30253 |
-| Canvas | Medium | Linux | Web app exploitation, LFI, SQLi |
-| Curling | Medium | Linux | Network exploitation |
-| Editor | Easy | Windows | Password attacks |
-| Eternal-Loop | Hard | Linux | Privilege escalation |
-| Fluffy | Medium | Windows | AD enumeration |
-| Artificial | Easy | Linux | TensorFlow model upload RCE, Backrest/Restic privesc |
-| CodePartTwo | Easy | Linux | js2py sandbox escape (CVE-2024-28397), npbackup-cli sudo |
-| Conversor | Easy | Linux | XSLT injection, needrestart privesc (CVE-2024-48990) |
-| Expressway | Easy | Linux | IKE/IPsec PSK cracking, hostname sudo bypass |
-| Outbound | Easy | Linux | Roundcube RCE (CVE-2025-49113), Below privesc (CVE-2025-27591) |
-| Planning | Easy | Linux | Grafana RCE (CVE-2024-9264), Crontab UI privesc |
-| Soulmate | Easy | Linux | CrushFTP bypass (CVE-2025-31161), Erlang SSH root |
-| … | … | … | … |
-| Triangles | Hard | Linux | Advanced pivoting & post-exploitation |
+> ⚡ *Note:* Each folder contains the write-up, flags, and any supporting files.
 
 > 🚀 **Future Additions:** Sherlock write-ups and more machines/challenges will be added regularly.
 
