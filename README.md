@@ -25,23 +25,23 @@ They cover web exploitation, CVE research, Active Directory, Linux and Windows p
 
 ## Machines
 
-| Machine | Difficulty | OS | Exploitation Techniques |
-|:---|:---:|:---:|---|
-| [Artificial](./Write-ups/Machines/Artificial/readme.md) <img src="./Write-ups/Machines/Artificial/images/01-banner.png" width="60" /> | ${\color{#3fb950}\textsf{Easy}}$ | Linux | TensorFlow model upload RCE, Backrest/Restic privesc |
-| [BoardLight](./Write-ups/Machines/BoardLight/exploit.md) | ${\color{#3fb950}\textsf{Easy}}$ | Linux | CVE-2023-30253 |
-| [Canvas](./Write-ups/Machines/Canvas/Canvas.md) | ${\color{#d29922}\textsf{Medium}}$ | Linux | Web app exploitation, LFI, SQLi |
-| [CodePartTwo](./Write-ups/Machines/CodePartTwo/readme.md) <img src="./Write-ups/Machines/CodePartTwo/images/01-banner.png" width="60" /> | ${\color{#3fb950}\textsf{Easy}}$ | Linux | js2py sandbox escape (CVE-2024-28397), npbackup-cli sudo |
-| [Conversor](./Write-ups/Machines/Conversor/readme.md) <img src="./Write-ups/Machines/Conversor/images/01-banner.png" width="60" /> | ${\color{#3fb950}\textsf{Easy}}$ | Linux | XSLT injection, needrestart privesc (CVE-2024-48990) |
-| [Curling](./Write-ups/Machines/Curling/Curling.md) | ${\color{#d29922}\textsf{Medium}}$ | Linux | Network exploitation |
-| [Editor](./Write-ups/Machines/Editor/readme.md) | ${\color{#3fb950}\textsf{Easy}}$ | Windows | Password attacks |
-| [Eternal-Loop](./Write-ups/Machines/Eternal-Loop/Eternal-Loop.md) | ${\color{#f85149}\textsf{Hard}}$ | Linux | Privilege escalation |
-| [Expressway](./Write-ups/Machines/Expressway/readme.md) <img src="./Write-ups/Machines/Expressway/images/01-banner.png" width="60" /> | ${\color{#3fb950}\textsf{Easy}}$ | Linux | IKE/IPsec PSK cracking, hostname sudo bypass |
-| [Fluffy](./Write-ups/Machines/Fluffy/readme.md) <img src="./Write-ups/Machines/Fluffy/images/01-banner.png" width="60" /> | ${\color{#3fb950}\textsf{Easy}}$ | Windows | AD enumeration, shadow credentials, ESC16 |
-| [Outbound](./Write-ups/Machines/Outbound/readme.md) <img src="./Write-ups/Machines/Outbound/images/01-banner.png" width="60" /> | ${\color{#3fb950}\textsf{Easy}}$ | Linux | Roundcube RCE (CVE-2025-49113), Below privesc (CVE-2025-27591) |
-| [Planning](./Write-ups/Machines/Planning/readme.md) <img src="./Write-ups/Machines/Planning/images/01-banner.png" width="60" /> | ${\color{#3fb950}\textsf{Easy}}$ | Linux | Grafana RCE (CVE-2024-9264), Crontab UI privesc |
-| [Soulmate](./Write-ups/Machines/Soulmate/readme.md) <img src="./Write-ups/Machines/Soulmate/images/01-banner.png" width="60" /> | ${\color{#3fb950}\textsf{Easy}}$ | Linux | CrushFTP bypass (CVE-2025-31161), Erlang SSH root |
-| … | … | … | … |
-| [Triangles](./Write-ups/Machines/Triangles/Triangles.md) | ${\color{#f85149}\textsf{Hard}}$ | Linux | Advanced pivoting & post-exploitation |
+| Icon | Machine | Difficulty | OS | Exploitation Techniques |
+|:---:|:---|:---:|:---:|---|
+| <img src="./Write-ups/Machines/Artificial/images/01-banner.png" width="60" /> | [Artificial](./Write-ups/Machines/Artificial/readme.md) | ${\color{#3fb950}\textsf{Easy}}$ | Linux | TensorFlow model upload RCE, Backrest/Restic privesc |
+| | [BoardLight](./Write-ups/Machines/BoardLight/exploit.md) | ${\color{#3fb950}\textsf{Easy}}$ | Linux | CVE-2023-30253 |
+| | [Canvas](./Write-ups/Machines/Canvas/Canvas.md) | ${\color{#d29922}\textsf{Medium}}$ | Linux | Web app exploitation, LFI, SQLi |
+| <img src="./Write-ups/Machines/CodePartTwo/images/01-banner.png" width="60" /> | [CodePartTwo](./Write-ups/Machines/CodePartTwo/readme.md) | ${\color{#3fb950}\textsf{Easy}}$ | Linux | js2py sandbox escape (CVE-2024-28397), npbackup-cli sudo |
+| <img src="./Write-ups/Machines/Conversor/images/01-banner.png" width="60" /> | [Conversor](./Write-ups/Machines/Conversor/readme.md) | ${\color{#3fb950}\textsf{Easy}}$ | Linux | XSLT injection, needrestart privesc (CVE-2024-48990) |
+| | [Curling](./Write-ups/Machines/Curling/Curling.md) | ${\color{#d29922}\textsf{Medium}}$ | Linux | Network exploitation |
+| | [Editor](./Write-ups/Machines/Editor/readme.md) | ${\color{#3fb950}\textsf{Easy}}$ | Windows | Password attacks |
+| | [Eternal-Loop](./Write-ups/Machines/Eternal-Loop/Eternal-Loop.md) | ${\color{#f85149}\textsf{Hard}}$ | Linux | Privilege escalation |
+| <img src="./Write-ups/Machines/Expressway/images/01-banner.png" width="60" /> | [Expressway](./Write-ups/Machines/Expressway/readme.md) | ${\color{#3fb950}\textsf{Easy}}$ | Linux | IKE/IPsec PSK cracking, hostname sudo bypass |
+| <img src="./Write-ups/Machines/Fluffy/images/01-banner.png" width="60" /> | [Fluffy](./Write-ups/Machines/Fluffy/readme.md) | ${\color{#3fb950}\textsf{Easy}}$ | Windows | AD enumeration, shadow credentials, ESC16 |
+| <img src="./Write-ups/Machines/Outbound/images/01-banner.png" width="60" /> | [Outbound](./Write-ups/Machines/Outbound/readme.md) | ${\color{#3fb950}\textsf{Easy}}$ | Linux | Roundcube RCE (CVE-2025-49113), Below privesc (CVE-2025-27591) |
+| <img src="./Write-ups/Machines/Planning/images/01-banner.png" width="60" /> | [Planning](./Write-ups/Machines/Planning/readme.md) | ${\color{#3fb950}\textsf{Easy}}$ | Linux | Grafana RCE (CVE-2024-9264), Crontab UI privesc |
+| <img src="./Write-ups/Machines/Soulmate/images/01-banner.png" width="60" /> | [Soulmate](./Write-ups/Machines/Soulmate/readme.md) | ${\color{#3fb950}\textsf{Easy}}$ | Linux | CrushFTP bypass (CVE-2025-31161), Erlang SSH root |
+| | … | … | … | … |
+| | [Triangles](./Write-ups/Machines/Triangles/Triangles.md) | ${\color{#f85149}\textsf{Hard}}$ | Linux | Advanced pivoting & post-exploitation |
 
 ## Challenges
 
