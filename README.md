@@ -4,25 +4,11 @@
 </div>
 
 
-Welcome to my **Hack The Box (HTB) write-ups repository**, a comprehensive collection of **hands-on cybersecurity walkthroughs**. This repository covers **HTB Academy labs, challenges, and machines**, including detailed step-by-step guides, screenshots, and relevant resources to help beginners and professionals sharpen their penetration testing and ethical hacking skills.
+Welcome to my **Hack The Box (HTB) write-ups repository**, a comprehensive collection of **hands-on cybersecurity walkthroughs**. This repository covers **HTB challenges and machines**, including detailed step-by-step guides, screenshots, and relevant resources to help beginners and professionals sharpen their penetration testing and ethical hacking skills.
 
 ---
 
 ## 📂 Repository Structure
-
-| Category | Subcategory | Description |
-|:---|:---|:---|
-| **Academy Labs** | 00. Intro to Academy | Beginner guides with images, fundamentals of Linux, Windows, Networking, Web apps, Bash scripting, and JavaScript deobfuscation |
-| | 01. Pre-Engagement | Learning process, Penetration testing workflow, setup guides, Linux & Windows fundamentals, Networking basics, Web requests |
-| | 02. Information Gathering | Nmap, Python scripting, DNS enumeration, OSINT, footprinting, corporate recon |
-| | 03. Vulnerability Assessment | Vulnerability scanning and Metasploit usage |
-| | 04. Exploitation | Password attacks, service exploitation, pivoting, AD enumeration |
-| | 05. Web Exploitation | Web proxies, Ffuf, SQLi, XSS, File Inclusion, Command Injection, Web apps security |
-| | 06. Post-Exploitation | Linux & Windows privilege escalation |
-| | 07. Lateral Movement | Techniques for moving across networked systems |
-| | 08. Proof-of-Concept | Buffer overflows, intro to assembly |
-| | 09. Post-Engagement | Reporting, documentation, attacking enterprise networks |
-| | 10. Misc | MacOS fundamentals, Secure coding, Whitebox pentesting |
 
 | **Challenges** | Name | Description |
 |:---|:---|:---|
@@ -44,6 +30,13 @@ Welcome to my **Hack The Box (HTB) write-ups repository**, a comprehensive colle
 | Editor | Easy | Windows | Password attacks |
 | Eternal-Loop | Hard | Linux | Privilege escalation |
 | Fluffy | Medium | Windows | AD enumeration |
+| Artificial | Easy | Linux | TensorFlow model upload RCE, Backrest/Restic privesc |
+| CodePartTwo | Easy | Linux | js2py sandbox escape (CVE-2024-28397), npbackup-cli sudo |
+| Conversor | Easy | Linux | XSLT injection, needrestart privesc (CVE-2024-48990) |
+| Expressway | Easy | Linux | IKE/IPsec PSK cracking, hostname sudo bypass |
+| Outbound | Easy | Linux | Roundcube RCE (CVE-2025-49113), Below privesc (CVE-2025-27591) |
+| Planning | Easy | Linux | Grafana RCE (CVE-2024-9264), Crontab UI privesc |
+| Soulmate | Easy | Linux | CrushFTP bypass (CVE-2025-31161), Erlang SSH root |
 | … | … | … | … |
 | Triangles | Hard | Linux | Advanced pivoting & post-exploitation |
 
