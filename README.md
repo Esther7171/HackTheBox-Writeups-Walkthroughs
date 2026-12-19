@@ -1,17 +1,32 @@
-# <div align="center">Hack The Box (HTB) Write-ups Repository</div>
-<div align='center'>
-  <img src='https://github.com/user-attachments/assets/9220f51d-b11c-4138-b21e-34102498f159'> </img>
+<div align="center">
+<img src="https://github.com/user-attachments/assets/9220f51d-b11c-4138-b21e-34102498f159" height="150"></img>
 </div>
 
+<div align="center">
 
-Welcome to my **Hack The Box (HTB) write-ups repository**, a comprehensive collection of **hands-on cybersecurity walkthroughs**. This repository covers **HTB challenges and machines**, including detailed step-by-step guides, screenshots, and relevant resources to help beginners and professionals sharpen their penetration testing and ethical hacking skills.
+![Platform](https://img.shields.io/badge/Platform-Hack%20The%20Box-9FEF00)
+![Focus](https://img.shields.io/badge/Focus-Penetration%20Testing-blue)
+![Level](https://img.shields.io/badge/Level-Beginner%20to%20Intermediate-brightgreen)
+![Machines](https://img.shields.io/badge/Machines-26-blueviolet)
+![Challenges](https://img.shields.io/badge/Challenges-58-orange)
+![License](https://img.shields.io/github/license/Esther7171/HackTheBox-Writeups-Walkthroughs)
+
+</div>
 
 ---
 
-## 📂 Repository Structure
+# Hack The Box Write-ups & Walkthroughs
 
-| **Machines** | Difficulty | Type | Exploitation Techniques |
-|:---|:---:|:---|:---|
+My Hack The Box write-ups: 26 machines and 58 challenges, the steps I took, the commands that worked and what I learned along the way. Each one has its own folder under [`Write-ups/`](./Write-ups) with a step-by-step writeup, flags and any supporting files.
+
+They cover web exploitation, CVE research, Active Directory, Linux and Windows privilege escalation, reverse engineering, forensics and Sherlock-style DFIR, from easy boxes to hard CTF challenges. Every machine covered is retired.
+
+---
+
+## Machines
+
+| Machine | Difficulty | OS | Exploitation Techniques |
+|:---|:---:|:---:|---|
 | Artificial | Easy | Linux | TensorFlow model upload RCE, Backrest/Restic privesc |
 | BoardLight | Easy | Linux | CVE-2023-30253 |
 | Canvas | Medium | Linux | Web app exploitation, LFI, SQLi |
@@ -28,39 +43,16 @@ Welcome to my **Hack The Box (HTB) write-ups repository**, a comprehensive colle
 | … | … | … | … |
 | Triangles | Hard | Linux | Advanced pivoting & post-exploitation |
 
-| **Challenges** | Name | Description |
+## Challenges
+
+| Challenge | Category | Description |
 |:---|:---|:---|
-| 0ld is g0ld | Linux challenge | Beginner-friendly CTF |
-| ArtificialUniversity | Linux/Windows challenge | Exploitation and enumeration |
-| baby nginxatsu | Web exploitation | Nginx configuration exploitation |
+| 0ld is g0ld | Linux | Beginner-friendly CTF |
+| ArtificialUniversity | Exploitation | Exploitation and enumeration |
+| baby nginxatsu | Web | Nginx configuration exploitation |
 | Baby RE | Reverse engineering | Binary analysis |
 | Baby Time Capsule | Forensics | File recovery and timeline analysis |
 | … | … | … |
 | Under Construction | Various | Placeholder for future challenges |
 
-> ⚡ *Note:* Each folder contains the write-up, flags, and any supporting files.
-
-> 🚀 **Future Additions:** Sherlock write-ups and more machines/challenges will be added regularly.
-
----
-
-## 📈 Features & Benefits
-
-- **Step-by-step walkthroughs:** Designed for beginners and professionals alike.
-- **Visual guidance:** Screenshots and images included in all labs.
-- **Hands-on learning:** Focused on practical skills rather than theory.
-- **Covers multiple topics:** Linux, Windows, Web, Networking, AD, Pentesting tools.
-
----
-
-## 🤝 Contributing
-
-Contributions are **highly welcome**! You can submit **pull requests** or **suggest improvements** while adhering to HTB’s rules:
-
-- Avoid spoilers for **active machines**.  
-- Focus on **educational content** and **learning resources**.  
-- Maintain **clear and structured guides** with images and references.  
-
----
-
-> Build your cybersecurity skills safely and ethically. Happy hacking! 🚀  
+Each folder holds the write-up, flags and any supporting files.
