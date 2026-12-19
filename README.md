@@ -27,32 +27,32 @@ They cover web exploitation, CVE research, Active Directory, Linux and Windows p
 
 | Machine | Difficulty | OS | Exploitation Techniques |
 |:---|:---:|:---:|---|
-| Artificial | Easy | Linux | TensorFlow model upload RCE, Backrest/Restic privesc |
-| BoardLight | Easy | Linux | CVE-2023-30253 |
-| Canvas | Medium | Linux | Web app exploitation, LFI, SQLi |
-| CodePartTwo | Easy | Linux | js2py sandbox escape (CVE-2024-28397), npbackup-cli sudo |
-| Conversor | Easy | Linux | XSLT injection, needrestart privesc (CVE-2024-48990) |
-| Curling | Medium | Linux | Network exploitation |
-| Editor | Easy | Windows | Password attacks |
-| Eternal-Loop | Hard | Linux | Privilege escalation |
-| Expressway | Easy | Linux | IKE/IPsec PSK cracking, hostname sudo bypass |
-| Fluffy | Easy | Windows | AD enumeration, shadow credentials, ESC16 |
-| Outbound | Easy | Linux | Roundcube RCE (CVE-2025-49113), Below privesc (CVE-2025-27591) |
-| Planning | Easy | Linux | Grafana RCE (CVE-2024-9264), Crontab UI privesc |
-| Soulmate | Easy | Linux | CrushFTP bypass (CVE-2025-31161), Erlang SSH root |
+| [Artificial](./Write-ups/Machines/Artificial/readme.md) <img src="./Write-ups/Machines/Artificial/images/01-banner.png" width="60" /> | ${\color{#3fb950}\textsf{Easy}}$ | Linux | TensorFlow model upload RCE, Backrest/Restic privesc |
+| [BoardLight](./Write-ups/Machines/BoardLight/exploit.md) | ${\color{#3fb950}\textsf{Easy}}$ | Linux | CVE-2023-30253 |
+| [Canvas](./Write-ups/Machines/Canvas/Canvas.md) | ${\color{#d29922}\textsf{Medium}}$ | Linux | Web app exploitation, LFI, SQLi |
+| [CodePartTwo](./Write-ups/Machines/CodePartTwo/readme.md) <img src="./Write-ups/Machines/CodePartTwo/images/01-banner.png" width="60" /> | ${\color{#3fb950}\textsf{Easy}}$ | Linux | js2py sandbox escape (CVE-2024-28397), npbackup-cli sudo |
+| [Conversor](./Write-ups/Machines/Conversor/readme.md) <img src="./Write-ups/Machines/Conversor/images/01-banner.png" width="60" /> | ${\color{#3fb950}\textsf{Easy}}$ | Linux | XSLT injection, needrestart privesc (CVE-2024-48990) |
+| [Curling](./Write-ups/Machines/Curling/Curling.md) | ${\color{#d29922}\textsf{Medium}}$ | Linux | Network exploitation |
+| [Editor](./Write-ups/Machines/Editor/readme.md) | ${\color{#3fb950}\textsf{Easy}}$ | Windows | Password attacks |
+| [Eternal-Loop](./Write-ups/Machines/Eternal-Loop/Eternal-Loop.md) | ${\color{#f85149}\textsf{Hard}}$ | Linux | Privilege escalation |
+| [Expressway](./Write-ups/Machines/Expressway/readme.md) <img src="./Write-ups/Machines/Expressway/images/01-banner.png" width="60" /> | ${\color{#3fb950}\textsf{Easy}}$ | Linux | IKE/IPsec PSK cracking, hostname sudo bypass |
+| [Fluffy](./Write-ups/Machines/Fluffy/readme.md) <img src="./Write-ups/Machines/Fluffy/images/01-banner.png" width="60" /> | ${\color{#3fb950}\textsf{Easy}}$ | Windows | AD enumeration, shadow credentials, ESC16 |
+| [Outbound](./Write-ups/Machines/Outbound/readme.md) <img src="./Write-ups/Machines/Outbound/images/01-banner.png" width="60" /> | ${\color{#3fb950}\textsf{Easy}}$ | Linux | Roundcube RCE (CVE-2025-49113), Below privesc (CVE-2025-27591) |
+| [Planning](./Write-ups/Machines/Planning/readme.md) <img src="./Write-ups/Machines/Planning/images/01-banner.png" width="60" /> | ${\color{#3fb950}\textsf{Easy}}$ | Linux | Grafana RCE (CVE-2024-9264), Crontab UI privesc |
+| [Soulmate](./Write-ups/Machines/Soulmate/readme.md) <img src="./Write-ups/Machines/Soulmate/images/01-banner.png" width="60" /> | ${\color{#3fb950}\textsf{Easy}}$ | Linux | CrushFTP bypass (CVE-2025-31161), Erlang SSH root |
 | … | … | … | … |
-| Triangles | Hard | Linux | Advanced pivoting & post-exploitation |
+| [Triangles](./Write-ups/Machines/Triangles/Triangles.md) | ${\color{#f85149}\textsf{Hard}}$ | Linux | Advanced pivoting & post-exploitation |
 
 ## Challenges
 
 | Challenge | Category | Description |
 |:---|:---|:---|
-| 0ld is g0ld | Linux | Beginner-friendly CTF |
-| ArtificialUniversity | Exploitation | Exploitation and enumeration |
-| baby nginxatsu | Web | Nginx configuration exploitation |
-| Baby RE | Reverse engineering | Binary analysis |
-| Baby Time Capsule | Forensics | File recovery and timeline analysis |
+| [0ld is g0ld](./Write-ups/Challanges/0ld%20is%20g0ld/readme.md) | Linux | Beginner-friendly CTF |
+| [ArtificialUniversity](./Write-ups/Challanges/ArtificialUniversity/readme.md) | Exploitation | Exploitation and enumeration |
+| [baby nginxatsu](./Write-ups/Challanges/baby%20nginxatsu/readme.md) | Web | Nginx configuration exploitation |
+| [Baby RE](./Write-ups/Challanges/Baby%20RE/readme.md) | Reverse engineering | Binary analysis |
+| [Baby Time Capsule](./Write-ups/Challanges/Baby%20Time%20Capsule/readme.md) | Forensics | File recovery and timeline analysis |
 | … | … | … |
-| Under Construction | Various | Placeholder for future challenges |
+| [Under Construction](./Write-ups/Challanges/Under%20Construction/readme.md) | Various | Placeholder for future challenges |
 
 Each folder holds the write-up, flags and any supporting files.
