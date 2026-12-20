@@ -1,4 +1,4 @@
-# <div align="center">[Outbound - HackTheBox writeup](https://www.hackthebox.com/machines/outbound)</div>
+# <div align="center">[Outbound - HackTheBox writeup](https://app.hackthebox.com/machines/Outbound)</div>
 
 <div align="center">End to end compromise of a vulnerable Roundcube webmail server, from enumeration and RCE to credential harvesting and root access</div>
 

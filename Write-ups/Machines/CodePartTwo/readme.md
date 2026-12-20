@@ -1,4 +1,4 @@
-# <div align="center">[CodePartTwo - HackTheBox writeup](https://www.hackthebox.com/machines/codeparttwo)</div>
+# <div align="center">[CodePartTwo - HackTheBox writeup](https://app.hackthebox.com/machines/CodePartTwo)</div>
 
 <div align="center">A Linux box where a vulnerable js2py dependency in a web code runner gives RCE, and a misconfigured npbackup-cli sudo entry leads to root</div>
 

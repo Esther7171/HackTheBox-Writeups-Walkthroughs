@@ -1,4 +1,4 @@
-# <div align="center">[Curling - HackTheBox writeup](https://www.hackthebox.com/machines/curling)</div>
+# <div align="center">[Curling - HackTheBox writeup](https://app.hackthebox.com/machines/Curling)</div>
 
 <div align="center">Finding a base64 secret in the page source to log into Joomla, planting a PHP web shell in the template for a reverse shell, unpacking a nested password backup to SSH as the user, and abusing a root cron curl config to read and write files as root.</div>
 

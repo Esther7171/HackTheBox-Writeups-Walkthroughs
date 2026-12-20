@@ -36,14 +36,14 @@ They cover web exploitation, CVE research, Active Directory, Linux and Windows p
 | [Expressway](./Write-ups/Machines/Expressway/readme.md) | <img src="./Write-ups/Machines/Expressway/images/01-banner.png" width="55" /> | ${\color{#3fb950}\textsf{Easy}}$ | Linux | IKE/IPsec PSK cracking, hostname sudo bypass |
 | [Fluffy](./Write-ups/Machines/Fluffy/readme.md) | <img src="./Write-ups/Machines/Fluffy/images/01-banner.png" width="55" /> | ${\color{#3fb950}\textsf{Easy}}$ | Windows | AD enumeration, shadow credentials, ESC16 |
 | [GreenHorn](./Write-ups/Machines/GreenHorn/readme.md) | <img src="./Write-ups/Machines/GreenHorn/images/01-banner.png" width="55" /> | ${\color{#3fb950}\textsf{Easy}}$ | Linux | Pluck CMS RCE, Depix pixelated password recovery |
-| [Laboratory](./Write-ups/Machines/Laboratory/readme.md) | | ${\color{#3fb950}\textsf{Easy}}$ | Linux | GitLab RCE, PATH hijack privesc |
-| [Lame](./Write-ups/Machines/Lame/readme.md) | | ${\color{#3fb950}\textsf{Easy}}$ | Linux | Samba usermap_script (CVE-2007-2447) |
-| [Openadmin](./Write-ups/Machines/Openadmin/readme.md) | | ${\color{#3fb950}\textsf{Easy}}$ | Linux | OpenNetAdmin RCE, credential reuse, sudo nano privesc |
+| [Laboratory](./Write-ups/Machines/Laboratory/readme.md) | <img src="./Write-ups/Machines/Laboratory/images/01-banner.png" width="55" /> | ${\color{#3fb950}\textsf{Easy}}$ | Linux | GitLab RCE, PATH hijack privesc |
+| [Lame](./Write-ups/Machines/Lame/readme.md) | <img src="./Write-ups/Machines/Lame/images/01-banner.png" width="55" /> | ${\color{#3fb950}\textsf{Easy}}$ | Linux | Samba usermap_script (CVE-2007-2447) |
+| [Openadmin](./Write-ups/Machines/Openadmin/readme.md) | <img src="./Write-ups/Machines/Openadmin/images/01-banner.png" width="55" /> | ${\color{#3fb950}\textsf{Easy}}$ | Linux | OpenNetAdmin RCE, credential reuse, sudo nano privesc |
 | [Outbound](./Write-ups/Machines/Outbound/readme.md) | <img src="./Write-ups/Machines/Outbound/images/01-banner.png" width="55" /> | ${\color{#3fb950}\textsf{Easy}}$ | Linux | Roundcube RCE (CVE-2025-49113), Below privesc (CVE-2025-27591) |
 | [PermX](./Write-ups/Machines/PermX/readme.md) | <img src="./Write-ups/Machines/PermX/images/01-banner.png" width="55" /> | ${\color{#3fb950}\textsf{Easy}}$ | Linux | Chamilo LMS upload (CVE-2023-4220), sudo ACL privesc |
 | [Planning](./Write-ups/Machines/Planning/readme.md) | <img src="./Write-ups/Machines/Planning/images/01-banner.png" width="55" /> | ${\color{#3fb950}\textsf{Easy}}$ | Linux | Grafana RCE (CVE-2024-9264), Crontab UI privesc |
-| [RedPanda](./Write-ups/Machines/RedPanda/readme.md) | | ${\color{#3fb950}\textsf{Easy}}$ | Linux | Java SSTI, metadata privesc |
-| [Reddish](./Write-ups/Machines/Reddish/readme.md) | | ${\color{#a371f7}\textsf{Insane}}$ | Linux | Node-RED RCE, pivoting, cron privesc |
+| [RedPanda](./Write-ups/Machines/RedPanda/readme.md) | <img src="./Write-ups/Machines/RedPanda/images/01-banner.png" width="55" /> | ${\color{#3fb950}\textsf{Easy}}$ | Linux | Spring Boot SSTI, XXE via image metadata to root SSH key |
+| [Reddish](./Write-ups/Machines/Reddish/readme.md) | <img src="./Write-ups/Machines/Reddish/images/01-banner.png" width="55" /> | ${\color{#a371f7}\textsf{Insane}}$ | Linux | Node-RED RCE, pivoting, cron privesc |
 | [Soulmate](./Write-ups/Machines/Soulmate/readme.md) | <img src="./Write-ups/Machines/Soulmate/images/01-banner.png" width="55" /> | ${\color{#3fb950}\textsf{Easy}}$ | Linux | CrushFTP bypass (CVE-2025-31161), Erlang SSH root |
 
 ## Challenges

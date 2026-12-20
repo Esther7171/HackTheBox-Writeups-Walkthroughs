@@ -1,4 +1,4 @@
-# <div align="center">[GreenHorn - HackTheBox writeup](https://www.hackthebox.com/machines/greenhorn)</div>
+# <div align="center">[GreenHorn - HackTheBox writeup](https://app.hackthebox.com/machines/GreenHorn)</div>
 
 <div align="center">Leaking a Pluck CMS admin hash from a self-hosted Gitea repository, cracking it for a reverse shell, reusing the password to move laterally, and recovering a pixelated root password from a PDF with Depix.</div>
 

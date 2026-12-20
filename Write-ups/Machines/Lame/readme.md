@@ -1,8 +1,10 @@
-# <div align="center">[Lame - HackTheBox writeup](https://www.hackthebox.com/machines/lame)</div>
+# <div align="center">[Lame - HackTheBox writeup](https://app.hackthebox.com/machines/Lame)</div>
 
 <div align="center">I enumerated an outdated Samba service and used the CVE-2007-2447 username map script command injection to land a shell as root straight away, then grabbed both flags.</div>
 
 <div align="center"> <img alt="Difficulty: Easy" src="https://img.shields.io/badge/Difficulty-Easy-brightgreen" /> <img alt="OS: Linux" src="https://img.shields.io/badge/OS-Linux-blue" /> </div>
+
+<p align="center"><img src="images/01-banner.png" alt="Lame" width="300" /></p>
 
 ## Introduction
 

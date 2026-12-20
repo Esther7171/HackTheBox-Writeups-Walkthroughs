@@ -1,4 +1,4 @@
-# <div align="center">[Fluffy - HackTheBox writeup](https://www.hackthebox.com/machines/fluffy)</div>
+# <div align="center">[Fluffy - HackTheBox writeup](https://app.hackthebox.com/machines/Fluffy)</div>
 
 <div align="center">An easy Windows Active Directory machine where pre-discovered credentials lead to an NTLMv2 hash capture via CVE-2025-24071, then privilege escalation through shadow credentials and an ESC16 certificate authority abuse to full domain compromise.</div>
 

@@ -1,4 +1,4 @@
-# <div align="center">[Planning - HackTheBox writeup](https://www.hackthebox.com/machines/planning)</div>
+# <div align="center">[Planning - HackTheBox writeup](https://app.hackthebox.com/machines/Planning)</div>
 
 <div align="center">An Easy Linux machine where I exploit an outdated Grafana for RCE, escape the container with leaked SSH credentials, and escalate to root by abusing a root owned Crontab UI.</div>
 

@@ -1,4 +1,4 @@
-# <div align="center">[PermX - HackTheBox writeup](https://www.hackthebox.com/machines/permx)</div>
+# <div align="center">[PermX - HackTheBox writeup](https://app.hackthebox.com/machines/PermX)</div>
 
 <div align="center">I abused an unauthenticated Chamilo file upload to land a www-data shell, reused database creds to SSH in as mtz, then turned a sudo ACL script into a root shell by writing to /etc/passwd through a symlink.</div>
 

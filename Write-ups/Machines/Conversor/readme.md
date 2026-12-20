@@ -1,4 +1,4 @@
-# <div align="center">[Conversor - HackTheBox writeup](https://www.hackthebox.com/machines/conversor)</div>
+# <div align="center">[Conversor - HackTheBox writeup](https://app.hackthebox.com/machines/Conversor)</div>
 
 <div align="center">A Linux machine where I turn an nmap XML conversion feature into server side XSLT code execution, then escalate through cracked credentials and a vulnerable needrestart to reach root.</div>
 

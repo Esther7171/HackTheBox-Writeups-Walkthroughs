@@ -1,8 +1,10 @@
-# <div align="center">[Openadmin - HackTheBox writeup](https://www.hackthebox.com/machines/openadmin)</div>
+# <div align="center">[Openadmin - HackTheBox writeup](https://app.hackthebox.com/machines/Openadmin)</div>
 
 <div align="center">I used an OpenNetAdmin 18.1.1 RCE for a foothold, pivoted through reused MySQL credentials to SSH as jimmy, read an SSH key from a local-only web app to land as joanna, and finished with a sudo nano GTFOBins break-out to root.</div>
 
 <div align="center"> <img alt="Difficulty: Easy" src="https://img.shields.io/badge/Difficulty-Easy-brightgreen" /> <img alt="OS: Linux" src="https://img.shields.io/badge/OS-Linux-blue" /> </div>
+
+<p align="center"><img src="images/01-banner.png" alt="Openadmin" width="300" /></p>
 
 ## Introduction
 

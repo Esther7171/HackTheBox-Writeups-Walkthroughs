@@ -1,4 +1,4 @@
-# <div align="center">[Editor - HackTheBox writeup](https://www.hackthebox.com/machines/editor)</div>
+# <div align="center">[Editor - HackTheBox writeup](https://app.hackthebox.com/machines/Editor)</div>
 
 <div align="center">Exploiting an XWiki unauthenticated RCE (CVE-2025-24893) for a foothold, reading database credentials from the XWiki config to move to a real user over SSH, and escalating to root through a vulnerable Netdata ndsudo plugin (CVE-2024-32019).</div>
 

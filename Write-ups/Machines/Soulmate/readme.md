@@ -1,4 +1,4 @@
-# <div align="center">[Soulmate - HackTheBox writeup](https://www.hackthebox.com/machines/soulmate)</div>
+# <div align="center">[Soulmate - HackTheBox writeup](https://app.hackthebox.com/machines/Soulmate)</div>
 
 <div align="center">An easy Linux dating site box where a CrushFTP authentication bypass leads to a web shell, hardcoded SSH credentials give the user flag, and a root Erlang SSH service hands over full command execution.</div>
 

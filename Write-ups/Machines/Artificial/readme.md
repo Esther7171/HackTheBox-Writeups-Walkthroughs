@@ -1,4 +1,4 @@
-# <div align="center">[Artificial - HackTheBox writeup](https://www.hackthebox.com/machines/artificial)</div>
+# <div align="center">[Artificial - HackTheBox writeup](https://app.hackthebox.com/machines/Artificial)</div>
 
 <div align="center">Exploiting a TensorFlow web RCE for initial access, cracking user credentials, moving laterally over SSH, and escalating to root through Backrest and Restic backups.</div>
 

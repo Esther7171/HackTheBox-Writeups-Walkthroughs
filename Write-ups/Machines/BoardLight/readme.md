@@ -1,4 +1,4 @@
-# <div align="center">[BoardLight - HackTheBox writeup](https://www.hackthebox.com/machines/boardlight)</div>
+# <div align="center">[BoardLight - HackTheBox writeup](https://app.hackthebox.com/machines/BoardLight)</div>
 
 <div align="center">Finding a hidden Dolibarr CRM subdomain, exploiting CVE-2023-30253 for a reverse shell, reusing leaked database credentials over SSH, and escalating to root through a vulnerable Enlightenment SUID binary (CVE-2022-37706).</div>
 

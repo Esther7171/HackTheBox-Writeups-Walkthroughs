@@ -1,4 +1,4 @@
-# <div align="center">[Expressway - HackTheBox writeup](https://www.hackthebox.com/machines/expressway)</div>
+# <div align="center">[Expressway - HackTheBox writeup](https://app.hackthebox.com/machines/Expressway)</div>
 
 <div align="center">A Linux machine focused on IKE/IPSec reconnaissance, PSK cracking, SSH access, and a hostname based sudo bypass.</div>
 
