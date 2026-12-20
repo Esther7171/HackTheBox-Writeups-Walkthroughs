@@ -28,7 +28,7 @@ They cover web exploitation, CVE research, Active Directory, Linux and Windows p
 | Machine | Icon | Difficulty | OS | Exploitation Techniques |
 |:---|:---:|:---:|:---:|---|
 | [Artificial](./Write-ups/Machines/Artificial/readme.md) | <img src="./Write-ups/Machines/Artificial/images/01-banner.png" width="55" /> | ${\color{#3fb950}\textsf{Easy}}$ | Linux | TensorFlow model upload RCE, Backrest/Restic privesc |
-| [BoardLight](./Write-ups/Machines/BoardLight/exploit.md) | | ${\color{#3fb950}\textsf{Easy}}$ | Linux | Dolibarr CVE-2023-30253, enlightenment privesc |
+| [BoardLight](./Write-ups/Machines/BoardLight/readme.md) | <img src="./Write-ups/Machines/BoardLight/images/01-banner.jpeg" width="55" /> | ${\color{#3fb950}\textsf{Easy}}$ | Linux | Dolibarr CVE-2023-30253, enlightenment privesc |
 | [CodePartTwo](./Write-ups/Machines/CodePartTwo/readme.md) | <img src="./Write-ups/Machines/CodePartTwo/images/01-banner.png" width="55" /> | ${\color{#3fb950}\textsf{Easy}}$ | Linux | js2py sandbox escape (CVE-2024-28397), npbackup-cli sudo |
 | [Conversor](./Write-ups/Machines/Conversor/readme.md) | <img src="./Write-ups/Machines/Conversor/images/01-banner.png" width="55" /> | ${\color{#3fb950}\textsf{Easy}}$ | Linux | XSLT injection, needrestart privesc (CVE-2024-48990) |
 | [Curling](./Write-ups/Machines/Curling/Curling.md) | | ${\color{#d29922}\textsf{Medium}}$ | Linux | CMS Made Simple, cron privesc |
