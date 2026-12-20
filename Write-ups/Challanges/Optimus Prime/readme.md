@@ -1,21 +1,10 @@
-# Optimus Prime HTB Challenge - Flag Writeup
+# <div align="center">[Optimus Prime - HackTheBox challenge](https://app.hackthebox.com/challenges/Optimus%20Prime)</div>
 
-🔗 [Hack The Box Optimus Prime Challenge Link](https://app.hackthebox.com/challenges/Optimus%2520Prime)
+<div align="center">Optimus Prime has returned to Earth, and I had to choose a historical character to overcome this threat. The goal was to analyze the challenge and retrieve the hidden flag.</div>
 
----
+<div align="center"> <img alt="Category: Crypto" src="https://img.shields.io/badge/Category-Crypto-blue" /> <img alt="Difficulty: Easy" src="https://img.shields.io/badge/Difficulty-Easy-brightgreen" /> </div>
 
-## 🎯 Challenge Overview
-
-**Challenge Name:** Optimus Prime
-**Category:** Crypto
-**Difficulty:** Easy (0 Points)
-**Objective:**
-Optimus Prime has returned to Earth. Choose a historical character and overcome this threat.
-Analyze the challenge to retrieve the hidden flag.
-
----
-
-## ✅ Final Flag
+## Flag
 
 ```
 HTB{3uc1id_w4z_th3_pr1me_h4x0r}

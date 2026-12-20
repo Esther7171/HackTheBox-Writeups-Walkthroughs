@@ -1,21 +1,10 @@
-# Interdimensional Internet HTB Challenge - Flag Writeup
+# <div align="center">[Interdimensional Internet - HackTheBox challenge](https://app.hackthebox.com/challenges/interdimensional%20internet)</div>
 
-🔗 [Hack The Box Interdimensional Internet Challenge Link](https://app.hackthebox.com/challenges/interdimensional%2520internet)
+<div align="center">Grandpa Rick is passed out from all the drinking and there is no concentrated dark matter calculator around when you need one. I had to explore the web application, get past its protections and uncover the hidden flag.</div>
 
----
+<div align="center"> <img alt="Category: Web" src="https://img.shields.io/badge/Category-Web-blue" /> <img alt="Difficulty: Medium" src="https://img.shields.io/badge/Difficulty-Medium-yellow" /> </div>
 
-## 🎯 Challenge Overview
-
-**Challenge Name:** Interdimensional Internet
-**Category:** Web
-**Difficulty:** Medium (0 Points)
-**Objective:**
-Aw man, aw geez, my grandpa Rick is passed out from all the drinking, where is a concentrated dark matter calculator when you need one, aw geez.
-Explore the web challenge, bypass protections, and uncover the hidden flag.
-
----
-
-## ✅ Final Flag
+## Flag
 
 ```
 HTB{d1d_y0u_h4v3_FuN_c4lcul4t1nG_Th3_d4rK_m4tt3r?!}

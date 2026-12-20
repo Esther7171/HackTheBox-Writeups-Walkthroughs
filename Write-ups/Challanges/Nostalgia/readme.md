@@ -1,23 +1,10 @@
-# Nostalgia HTB Challenge - Flag Writeup
+# <div align="center">[Nostalgia - HackTheBox challenge](https://app.hackthebox.com/challenges/Nostalgia)</div>
 
-🔗 [Hack The Box Nostalgia Challenge Link](https://app.hackthebox.com/challenges/Nostalgia)
+<div align="center">The story is about finding a dusty old box with an advanced flash card labeled "Nostalgia" inside it. After inserting the card, a strange game logo shows up and asks for a cheat code, and I had to figure that code out to get the flag.</div>
 
----
+<div align="center"> <img alt="Category: Forensics" src="https://img.shields.io/badge/Category-Forensics-blue" /> <img alt="Difficulty: Medium" src="https://img.shields.io/badge/Difficulty-Medium-yellow" /> </div>
 
-## 🎯 Challenge Overview
-
-**Challenge Name:** Nostalgia
-**Category:** Forensics / Miscellaneous
-**Difficulty:** Medium (40 Points)
-**Objective:**
-It’s late at night and your room’s a mess. You stumble upon a dusty old box and decide to go through it.
-You start unveiling hidden childhood memories and find a mesmerizing advanced flash card labeled **"Nostalgia"**.
-After inserting the card, a strange game logo welcomes you, and it expects you to input a **cheat code**.
-Can you figure it out and retrieve the flag?
-
----
-
-## ✅ Final Flag
+## Flag
 
 ```
 HTB{GBA_RuLeZ_DudE}

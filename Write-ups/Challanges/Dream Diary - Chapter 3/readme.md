@@ -1,21 +1,10 @@
-# Dream Diary: Chapter 3 HTB Challenge - Flag Writeup
+# <div align="center">[Dream Diary: Chapter 3 - HackTheBox challenge](https://app.hackthebox.com/challenges/Dream%20Diary%3A%20Chapter%203)</div>
 
-🔗 [Hack The Box Dream Diary: Chapter 3 Challenge Link](https://app.hackthebox.com/challenges/Dream%2520Diary%253A%2520Chapter%25203)
+<div align="center">I had to defeat blacklists using ROP and heap techniques. On the remote instance the heap offset may need to be adjusted by 16 bytes for the exploit to land.</div>
 
----
+<div align="center"> <img alt="Category: Pwn" src="https://img.shields.io/badge/Category-Pwn-blue" /> <img alt="Difficulty: Hard" src="https://img.shields.io/badge/Difficulty-Hard-red" /> </div>
 
-## 🎯 Challenge Overview
-
-**Challenge Name:** Dream Diary: Chapter 3
-**Category:** Pwn
-**Difficulty:** Hard (0 Points)
-**Objective:**
-Defeat blacklists using ROP and heap techniques.
-You might need to adjust your heap offset by 16 bytes on the remote instance to successfully exploit the challenge.
-
----
-
-## ✅ Final Flag
+## Flag
 
 ```
 HTB{m0d3rN_Nu11_bYT3+s3cC0mP_b1@Ck1i5t1Ng=>n0t_s0_S@f3!!!}

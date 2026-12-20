@@ -1,21 +1,10 @@
-# The Suspicious Reviewer HTB Challenge - Flag Writeup
+# <div align="center">[The Suspicious Reviewer - HackTheBox challenge](https://app.hackthebox.com/challenges/The%20Suspicious%20Reviewer)</div>
 
-🔗 [Hack The Box The Suspicious Reviewer Challenge Link](https://app.hackthebox.com/challenges/The%2520Suspicious%2520Reviewer)
+<div align="center">I had to investigate the fraudulent social media profile "TechReviewer2024" on SocialConnect, identify the signs of artificial creation and coordinated inauthentic behavior, and extract the contact information that reveals the real person behind the fake account.</div>
 
----
+<div align="center"> <img alt="Category: OSINT" src="https://img.shields.io/badge/Category-OSINT-blue" /> <img alt="Difficulty: Very Easy" src="https://img.shields.io/badge/Difficulty-Very%20Easy-brightgreen" /> </div>
 
-## 🎯 Challenge Overview
-
-**Challenge Name:** The Suspicious Reviewer
-**Category:** OSINT
-**Difficulty:** Very Easy (20 Points)
-**Objective:**
-Investigate the fraudulent social media profile "TechReviewer2024" on SocialConnect.
-Identify signs of artificial creation and coordinated inauthentic behavior, and extract contact information that reveals the real person behind the fake account.
-
----
-
-## ✅ Final Flag
+## Flag
 
 ```
 HTB{alex.morgan@tempmail.com}

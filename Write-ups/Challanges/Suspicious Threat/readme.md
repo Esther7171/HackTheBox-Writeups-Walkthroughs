@@ -1,21 +1,10 @@
-# Suspicious Threat HTB Challenge - Flag Writeup
+# <div align="center">[Suspicious Threat - HackTheBox challenge](https://app.hackthebox.com/challenges/Suspicious%20Threat)</div>
 
-🔗 [Hack The Box Suspicious Threat Challenge Link](https://app.hackthebox.com/challenges/Suspicious%2520Threat)
+<div align="center">The SSH server was throwing strange library linking errors and critical folders were missing despite being confirmed present. I had to investigate the library loading process and the filesystem for signs of a userland rootkit, using the provided credentials <code>root:hackthebox</code>.</div>
 
----
+<div align="center"> <img alt="Category: Forensics" src="https://img.shields.io/badge/Category-Forensics-blue" /> <img alt="Difficulty: Easy" src="https://img.shields.io/badge/Difficulty-Easy-brightgreen" /> </div>
 
-## 🎯 Challenge Overview
-
-**Challenge Name:** Suspicious Threat
-**Category:** Forensics
-**Difficulty:** Easy (30 Points)
-**Objective:**
-The SSH server is exhibiting strange library linking errors, and critical folders are missing despite being confirmed present.
-Investigate the anomalies in the library loading process and filesystem to identify signs of a userland rootkit. Credentials provided: `root:hackthebox`.
-
----
-
-## ✅ Final Flag
+## Flag
 
 ```
 HTB{Us3rL4nd_R00tK1t_R3m0v3dd!}

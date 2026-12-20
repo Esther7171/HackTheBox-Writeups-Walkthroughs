@@ -1,22 +1,10 @@
-# Pusheen Loves Graphs HTB Challenge - Flag Writeup
+# <div align="center">[Pusheen Loves Graphs - HackTheBox challenge](https://app.hackthebox.com/challenges/Pusheen%20Loves%20Graphs)</div>
 
-🔗 [Hack The Box Pusheen Loves Graphs Challenge Link](https://app.hackthebox.com/challenges/Pusheen%2520Loves%2520Graphs)
+<div align="center">Pusheen just loves graphs, Graphs, and IDA, and will not use anything else for reverse engineering. I had to analyze the challenge binary in IDA to recover the hidden flag.</div>
 
----
+<div align="center"> <img alt="Category: Misc" src="https://img.shields.io/badge/Category-Misc-blue" /> <img alt="Difficulty: Easy" src="https://img.shields.io/badge/Difficulty-Easy-brightgreen" /> </div>
 
-## 🎯 Challenge Overview
-
-**Challenge Name:** Pusheen Loves Graphs
-**Category:** Miscellaneous / Reverse Engineering
-**Difficulty:** Easy (0 Points)
-**Objective:**
-Pusheen just loves graphs, Graphs, and IDA.
-Did you know cats are weirdly controlling about their reverse engineering tools?
-Pusheen just won’t use anything except IDA. Analyze the challenge using IDA to retrieve the hidden flag.
-
----
-
-## ✅ Final Flag
+## Flag
 
 ```
 HTB{fUn_w17h_CFGz}

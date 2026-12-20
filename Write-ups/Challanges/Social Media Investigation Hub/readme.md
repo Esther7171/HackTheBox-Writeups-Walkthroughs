@@ -1,21 +1,10 @@
-# Social Media Investigation Hub HTB Challenge - Flag Writeup
+# <div align="center">[Social Media Investigation Hub - HackTheBox challenge](https://app.hackthebox.com/challenges/Social%20Media%20Investigation%20Hub)</div>
 
-🔗 [Hack The Box Social Media Investigation Hub Challenge Link](https://app.hackthebox.com/challenges/Social%2520Media%2520Investigation%2520Hub)
+<div align="center">Alex Morgan is connected to RivalTech and has been running fake review campaigns against TechFlow. I had to map Alex's digital footprint across social media platforms, uncover the coordination with other actors and gather the evidence that makes up the flag.</div>
 
----
+<div align="center"> <img alt="Category: OSINT" src="https://img.shields.io/badge/Category-OSINT-blue" /> <img alt="Difficulty: Very Easy" src="https://img.shields.io/badge/Difficulty-Very%20Easy-brightgreen" /> </div>
 
-## 🎯 Challenge Overview
-
-**Challenge Name:** Social Media Investigation Hub
-**Category:** OSINT
-**Difficulty:** Very Easy (20 Points)
-**Objective:**
-Alex Morgan is connected to RivalTech and has been conducting fake review campaigns against TechFlow.
-Your task is to map Alex’s digital footprint across social media platforms, uncover coordination with other actors, and gather evidence to retrieve the flag.
-
----
-
-## ✅ Final Flag
+## Flag
 
 ```
 HTB{alexmorgan_operationsocialstorm2024_february2024}

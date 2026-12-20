@@ -1,23 +1,10 @@
-# Reminiscent HTB Challenge - Flag Writeup
+# <div align="center">[Reminiscent - HackTheBox challenge](https://app.hackthebox.com/challenges/Reminiscent)</div>
 
-🔗 [Hack The Box Reminiscent Challenge Link](https://app.hackthebox.com/challenges/Reminiscent)
+<div align="center">Suspicious traffic was detected from a recruiter's virtual PC, and a memory dump of the VM was captured before it was pulled off the network, along with a copy of an email about a resume. I had to analyze the memory dump and decode the source of the malware to find the flag.</div>
 
----
+<div align="center"> <img alt="Category: Forensics" src="https://img.shields.io/badge/Category-Forensics-blue" /> <img alt="Difficulty: Easy" src="https://img.shields.io/badge/Difficulty-Easy-brightgreen" /> </div>
 
-## 🎯 Challenge Overview
-
-**Challenge Name:** Reminiscent
-**Category:** Forensics
-**Difficulty:** Easy (30 Points)
-**Objective:**
-Suspicious traffic was detected from a recruiter’s virtual PC.
-A memory dump of the offending VM was captured before it was removed from the network for imaging and analysis.
-A copy of an email related to the recruiter’s resume was also provided.
-Analyze the memory dump and decode the source of the malware to find the flag.
-
----
-
-## ✅ Final Flag
+## Flag
 
 ```
 HTB{$_j0G_y0uR_M3m0rY_$}

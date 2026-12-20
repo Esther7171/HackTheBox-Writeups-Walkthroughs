@@ -1,21 +1,10 @@
-# Hackerman HTB Challenge - Flag Writeup
+# <div align="center">[Hackerman - HackTheBox challenge](https://app.hackthebox.com/challenges/Hackerman)</div>
 
-🔗 [Hack The Box Hackerman Challenge Link](https://app.hackthebox.com/challenges/17)
+<div align="center">There is something hidden inside a photo. I had to analyze the image, find the hidden data and extract the flag.</div>
 
----
+<div align="center"> <img alt="Category: Misc" src="https://img.shields.io/badge/Category-Misc-blue" /> <img alt="Difficulty: Easy" src="https://img.shields.io/badge/Difficulty-Easy-brightgreen" /> </div>
 
-## 🎯 Challenge Overview
-
-**Challenge Name:** Hackerman
-**Category:** Misc
-**Difficulty:** Easy (0 Points)
-**Objective:**
-There’s something hidden inside a photo.
-Your task is to analyze the image, identify hidden data (such as via steganography), and extract the hidden flag.
-
----
-
-## ✅ Final Flag
+## Flag
 
 ```
 HTB{3v1l_c0rp}

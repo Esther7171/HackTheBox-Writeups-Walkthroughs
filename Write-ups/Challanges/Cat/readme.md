@@ -1,21 +1,10 @@
-# Cat HTB Challenge - Flag Writeup
+# <div align="center">[Cat - HackTheBox challenge](https://app.hackthebox.com/challenges/Cat)</div>
 
-🔗 [Hack The Box Cat Challenge Link](https://app.hackthebox.com/challenges/Cat)
+<div align="center">The challenge hint is "easy leaks". I had to analyze the provided files, spot the insecure practice behind them, which was an unprotected backup, and retrieve the hidden flag.</div>
 
----
+<div align="center"> <img alt="Category: Mobile" src="https://img.shields.io/badge/Category-Mobile-blue" /> <img alt="Difficulty: Easy" src="https://img.shields.io/badge/Difficulty-Easy-brightgreen" /> </div>
 
-## 🎯 Challenge Overview
-
-**Challenge Name:** Cat
-**Category:** Mobile
-**Difficulty:** Easy (10 Points)
-**Objective:**
-Easy leaks.
-Analyze the provided files, identify insecure practices such as unprotected backups, and retrieve the hidden flag.
-
----
-
-## ✅ Final Flag
+## Flag
 
 ```
 HTB{ThisBackupIsUnprotected}

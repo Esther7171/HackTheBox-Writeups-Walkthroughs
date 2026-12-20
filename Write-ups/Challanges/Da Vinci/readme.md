@@ -1,21 +1,10 @@
-# Da Vinci HTB Challenge - Flag Writeup
+# <div align="center">[Da Vinci - HackTheBox challenge](https://app.hackthebox.com/challenges/Da%20Vinci)</div>
 
-🔗 [Hack The Box Da Vinci Challenge Link](https://app.hackthebox.com/challenges/Da%2520Vinci)
+<div align="center">Secrets are hidden inside images related to the Mona Lisa. I had to analyze the images, looking at things like steganography and metadata, to reveal the flag.</div>
 
----
+<div align="center"> <img alt="Category: Misc" src="https://img.shields.io/badge/Category-Misc-blue" /> <img alt="Difficulty: Easy" src="https://img.shields.io/badge/Difficulty-Easy-brightgreen" /> </div>
 
-## 🎯 Challenge Overview
-
-**Challenge Name:** Da Vinci
-**Category:** Misc
-**Difficulty:** Easy (0 Points)
-**Objective:**
-Hidden secrets are embedded within images related to the Mona Lisa.
-Your task is to analyze the images, uncover hidden information (e.g., using steganography or metadata analysis), and reveal the secret flag.
-
----
-
-## ✅ Final Flag
+## Flag
 
 ```
 HTB{M0n@_L1z@_!s_D3@D}

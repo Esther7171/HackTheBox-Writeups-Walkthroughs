@@ -1,21 +1,10 @@
-# Poly HTB Challenge - Flag Writeup
+# <div align="center">[Poly - HackTheBox challenge](https://app.hackthebox.com/challenges/Poly)</div>
 
-🔗 [Hack The Box Poly Challenge Link](https://app.hackthebox.com/challenges/Poly)
+<div align="center">The challenge simply asks whether I can find the flag. I had to analyze the provided files and reverse the logic to uncover it.</div>
 
----
+<div align="center"> <img alt="Category: Reversing" src="https://img.shields.io/badge/Category-Reversing-blue" /> <img alt="Difficulty: Insane" src="https://img.shields.io/badge/Difficulty-Insane-blueviolet" /> </div>
 
-## 🎯 Challenge Overview
-
-**Challenge Name:** Poly
-**Category:** Reversing
-**Difficulty:** Insane (100 Points)
-**Objective:**
-Can you find the flag?
-Analyze the provided files and reverse the logic to uncover the hidden flag.
-
----
-
-## ✅ Final Flag
+## Flag
 
 ```
 HTB{7h1s_3LF_15_A_Po1yGl0T}

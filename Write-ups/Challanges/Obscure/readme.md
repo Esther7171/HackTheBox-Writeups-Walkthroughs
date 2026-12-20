@@ -1,23 +1,10 @@
-# Obscure HTB Challenge - Flag Writeup
+# <div align="center">[Obscure - HackTheBox challenge](https://app.hackthebox.com/challenges/Obscure)</div>
 
-🔗 [Hack The Box Obscure Challenge Link](https://app.hackthebox.com/challenges/Obscure)
+<div align="center">An attacker abused an arbitrary PHP file upload on an Apache server and dropped an obfuscated shell named support.php. I was given the tcpdump capture from the two minutes before the HTTP service was terminated, and I had to work out which commands the attacker ran and find the flag.</div>
 
----
+<div align="center"> <img alt="Category: Forensics" src="https://img.shields.io/badge/Category-Forensics-blue" /> <img alt="Difficulty: Easy" src="https://img.shields.io/badge/Difficulty-Easy-brightgreen" /> </div>
 
-## 🎯 Challenge Overview
-
-**Challenge Name:** Obscure
-**Category:** Forensics
-**Difficulty:** Easy (30 Points)
-**Objective:**
-An attacker found a vulnerability in the web server allowing arbitrary PHP file uploads to the Apache server.
-The attacker uploaded what appears to be an obfuscated shell (`support.php`).
-Logs from `tcpdump` were provided for analysis during the two minutes before HTTP service was terminated.
-Your task is to analyze the logs, identify commands the attacker executed, and find the flag.
-
----
-
-## ✅ Final Flag
+## Flag
 
 ```
 HTB{pr0tect_y0_shellZ}

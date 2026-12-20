@@ -1,21 +1,10 @@
-# Cryptohorrific HTB Challenge - Flag Writeup
+# <div align="center">[Cryptohorrific - HackTheBox challenge](https://app.hackthebox.com/challenges/Cryptohorrific)</div>
 
-🔗 [Hack The Box Cryptohorrific Challenge Link](https://app.hackthebox.com/challenges/Cryptohorrific)
+<div align="center">Secure coding is the keystone of application security. I had to analyze the mobile application, reverse engineer its weak cryptography, and recover the hidden flag.</div>
 
----
+<div align="center"> <img alt="Category: Mobile" src="https://img.shields.io/badge/Category-Mobile-blue" /> <img alt="Difficulty: Medium" src="https://img.shields.io/badge/Difficulty-Medium-yellow" /> </div>
 
-## 🎯 Challenge Overview
-
-**Challenge Name:** Cryptohorrific
-**Category:** Mobile
-**Difficulty:** Medium (40 Points)
-**Objective:**
-Secure coding is the keystone of application security!
-Analyze the mobile application, reverse engineer any weak cryptography, and retrieve the hidden flag.
-
----
-
-## ✅ Final Flag
+## Flag
 
 ```
 HTB{%SoC00l_H4ckTh3b0xbyBs3cur31stCh4ll3ng3!!Cr4zY%}

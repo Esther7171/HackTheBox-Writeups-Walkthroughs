@@ -1,21 +1,10 @@
-# Under Construction HTB Challenge - Flag Writeup
+# <div align="center">[Under Construction - HackTheBox challenge](https://app.hackthebox.com/challenges/Under%20Construction)</div>
 
-🔗 [Hack The Box Under Construction Challenge Link](https://app.hackthebox.com/challenges/Under%2520Construction)
+<div align="center">A web development company is building a new site that is still under construction. I had to explore the site, bypass its protections and obtain the hidden flag.</div>
 
----
+<div align="center"> <img alt="Category: Web" src="https://img.shields.io/badge/Category-Web-blue" /> <img alt="Difficulty: Medium" src="https://img.shields.io/badge/Difficulty-Medium-yellow" /> </div>
 
-## 🎯 Challenge Overview
-
-**Challenge Name:** Under Construction
-**Category:** Web
-**Difficulty:** Medium (0 Points)
-**Objective:**
-A company that specializes in web development is creating a new site that is currently under construction.
-Can you explore the site, bypass any protections, and obtain the hidden flag?
-
----
-
-## ✅ Final Flag
+## Flag
 
 ```
 HTB{d0n7_3xp053_y0ur_publ1ck3y}

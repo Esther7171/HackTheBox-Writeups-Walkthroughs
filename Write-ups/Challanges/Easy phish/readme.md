@@ -1,21 +1,10 @@
-# Easy Phish HTB Challenge - Flag Writeup
+# <div align="center">[Easy Phish - HackTheBox challenge](https://app.hackthebox.com/challenges/Easy%20Phish)</div>
 
-🔗 [Hack The Box Easy Phish Challenge Link](https://app.hackthebox.com/challenges/Easy%2520Phish)
+<div align="center">Customers of secure-startup.com have been receiving very convincing phishing emails. I had to look at the domain configuration and email setup to figure out why those emails get through and pull the flag out of it.</div>
 
----
+<div align="center"> <img alt="Category: OSINT" src="https://img.shields.io/badge/Category-OSINT-blue" /> <img alt="Difficulty: Easy" src="https://img.shields.io/badge/Difficulty-Easy-brightgreen" /> </div>
 
-## 🎯 Challenge Overview
-
-**Challenge Name:** Easy Phish
-**Category:** OSINT
-**Difficulty:** Easy (0 Points)
-**Objective:**
-Customers of secure-startup.com have been receiving very convincing phishing emails.
-Analyze the phishing techniques, email headers, and domain configurations to figure out why the emails are successful and extract the hidden flag.
-
----
-
-## ✅ Final Flag
+## Flag
 
 ```
 HTB{RIP_SPF_Always_2nd_F1ddl3_2_DMARC}

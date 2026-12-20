@@ -1,21 +1,10 @@
-# 0ld is g0ld HTB Challenge - Flag Writeup
+# <div align="center">[0ld is g0ld - HackTheBox challenge](https://app.hackthebox.com/challenges/0ld%20is%20g0ld)</div>
 
-🔗 [Hack The Box 0ld is g0ld Challenge Link](https://app.hackthebox.com/challenges/0ld%2520is%2520g0ld)
+<div align="center">Old algorithms are not a waste, they are really precious. In this one I had to work through the challenge with classical techniques such as Morse code to uncover the hidden flag.</div>
 
----
+<div align="center"> <img alt="Category: Miscellaneous" src="https://img.shields.io/badge/Category-Miscellaneous-blue" /> <img alt="Difficulty: Easy" src="https://img.shields.io/badge/Difficulty-Easy-brightgreen" /> </div>
 
-## 🎯 Challenge Overview
-
-**Challenge Name:** 0ld is g0ld
-**Category:** Miscellaneous
-**Difficulty:** Easy (0 Points)
-**Objective:**
-Old algorithms are not a waste, but are really precious...
-Analyze the challenge and use classical techniques (such as Morse code) to uncover the hidden flag.
-
----
-
-## ✅ Final Flag
+## Flag
 
 ```
 HTB{R1PSAMU3LM0RS3}

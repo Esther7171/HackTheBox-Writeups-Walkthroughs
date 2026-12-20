@@ -1,21 +1,10 @@
-# Bypass HTB Challenge - Flag Writeup
+# <div align="center">[Bypass - HackTheBox challenge](https://app.hackthebox.com/challenges/Bypass)</div>
 
-🔗 [Hack The Box Bypass Challenge Link](https://app.hackthebox.com/challenges/Bypass)
+<div align="center">The client is in full control here. I had to bypass the authentication mechanism in the binary and read the key to get the flag.</div>
 
----
+<div align="center"> <img alt="Category: Reversing" src="https://img.shields.io/badge/Category-Reversing-blue" /> <img alt="Difficulty: Easy" src="https://img.shields.io/badge/Difficulty-Easy-brightgreen" /> </div>
 
-## 🎯 Challenge Overview
-
-**Challenge Name:** Bypass
-**Category:** Reversing
-**Difficulty:** Easy (20 Points)
-**Objective:**
-The Client is in full control.
-Bypass the authentication mechanism and read the key to retrieve the flag.
-
----
-
-## ✅ Final Flag
+## Flag
 
 ```
 HTB{SuP3rC00lFL4g}

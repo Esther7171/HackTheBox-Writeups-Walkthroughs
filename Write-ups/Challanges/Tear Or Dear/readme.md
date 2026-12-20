@@ -1,22 +1,10 @@
-# Tear Or Dear HTB Challenge - Flag Writeup
+# <div align="center">[Tear Or Dear - HackTheBox challenge](https://app.hackthebox.com/challenges/Tear%20Or%20Dear)</div>
 
-🔗 [Hack The Box Tear Or Dear Challenge Link](https://app.hackthebox.com/challenges/3)
+<div align="center">I had to find the username and password from the provided files and submit them in the format `HTB{username:password}`. The challenge warns that it can produce false positives.</div>
 
----
+<div align="center"> <img alt="Category: Reversing" src="https://img.shields.io/badge/Category-Reversing-blue" /> <img alt="Difficulty: Easy" src="https://img.shields.io/badge/Difficulty-Easy-brightgreen" /> </div>
 
-## 🎯 Challenge Overview
-
-**Challenge Name:** Tear Or Dear
-**Category:** Reversing
-**Difficulty:** Easy (0 Points)
-**Objective:**
-Find the username and password from the provided files and submit them in the flag format:
-`HTB{username:password}`
-⚠️ **Warning:** It can produce false positives.
-
----
-
-## ✅ Final Flag
+## Flag
 
 ```
 HTB{piph:roiw!@#}

@@ -1,22 +1,10 @@
-# Baby RE HTB Challenge - Flag Writeup
+# <div align="center">[Baby RE - HackTheBox challenge](https://app.hackthebox.com/challenges/Baby%20RE)</div>
 
-🔗 [Hack The Box Baby RE Challenge Link](https://app.hackthebox.com/challenges/Baby%2520RE)
+<div align="center">A basic reversing challenge that asks me to show my fundamental skills. There are four different ways to solve it, and each one comes down to reversing the logic of the provided binary to reveal the flag.</div>
 
----
+<div align="center"> <img alt="Category: Reversing" src="https://img.shields.io/badge/Category-Reversing-blue" /> <img alt="Difficulty: Easy" src="https://img.shields.io/badge/Difficulty-Easy-brightgreen" /> </div>
 
-## 🎯 Challenge Overview
-
-**Challenge Name:** Baby RE
-**Category:** Reversing
-**Difficulty:** Easy (0 Points)
-**Objective:**
-Show us your basic skills!
-(P.S. There are **4 ways to solve this**, are you willing to try them all?)
-Analyze the provided files and reverse the logic to reveal the flag.
-
----
-
-## ✅ Final Flag
+## Flag
 
 ```
 HTB{B4BY_R3V_TH4TS_EZ}

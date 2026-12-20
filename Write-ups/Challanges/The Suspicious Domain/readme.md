@@ -1,22 +1,10 @@
-# The Suspicious Domain HTB Challenge - Flag Writeup
+# <div align="center">[The Suspicious Domain - HackTheBox challenge](https://app.hackthebox.com/challenges/The%20Suspicious%20Domain)</div>
 
-🔗 [Hack The Box The Suspicious Domain Challenge Link](https://app.hackthebox.com/challenges/The%2520Suspicious%2520Domain)
+<div align="center">Investigators found the suspicious profile "TechReviewer2024" manipulating reviews for TechFlow, with the domain "alexmorgan-reviews.net" at the centre of the operation. I used DomainScope to analyze the domain, answer the investigative questions and correlate the findings to unlock the final flag.</div>
 
----
+<div align="center"> <img alt="Category: OSINT" src="https://img.shields.io/badge/Category-OSINT-blue" /> <img alt="Difficulty: Very Easy" src="https://img.shields.io/badge/Difficulty-Very%20Easy-brightgreen" /> </div>
 
-## 🎯 Challenge Overview
-
-**Challenge Name:** The Suspicious Domain
-**Category:** OSINT
-**Difficulty:** Very Easy (20 Points)
-**Objective:**
-Investigators discovered the suspicious profile "TechReviewer2024" manipulating reviews for TechFlow.
-The domain "alexmorgan-reviews.net" is central to this operation.
-Use DomainScope to analyze the domain, answer investigative questions, and correlate findings to unlock the final flag.
-
----
-
-## ✅ Final Flag
+## Flag
 
 ```
 HTB{techflow-tempmail-4}

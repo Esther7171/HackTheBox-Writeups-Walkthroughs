@@ -1,22 +1,10 @@
-# misDIRection HTB Challenge - Flag Writeup
+# <div align="center">[misDIRection - HackTheBox challenge](https://app.hackthebox.com/challenges/misDIRection)</div>
 
-🔗 [Hack The Box misDIRection Challenge Link](https://app.hackthebox.com/challenges/misDIRection)
+<div align="center">During an assessment of a Unix system, the HTB team found a suspicious directory but could not find any malicious files inside it. I had to look carefully at the directory structure itself to find what was overlooked and retrieve the flag.</div>
 
----
+<div align="center"> <img alt="Category: Misc" src="https://img.shields.io/badge/Category-Misc-blue" /> <img alt="Difficulty: Easy" src="https://img.shields.io/badge/Difficulty-Easy-brightgreen" /> </div>
 
-## 🎯 Challenge Overview
-
-**Challenge Name:** misDIRection
-**Category:** Miscellaneous
-**Difficulty:** Easy (0 Points)
-**Objective:**
-During an assessment of a Unix system, the HTB team found a suspicious directory.
-They looked at everything within but couldn’t find any files with malicious intent.
-Analyze the directory structure carefully to find hidden or overlooked files and retrieve the flag.
-
----
-
-## ✅ Final Flag
+## Flag
 
 ```
 HTB{DIR3ctLy_1n_Pl41n_Si7e}

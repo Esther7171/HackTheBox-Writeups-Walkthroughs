@@ -1,21 +1,10 @@
-# Pseudo HTB Challenge - Flag Writeup
+# <div align="center">[Pseudo - HackTheBox challenge](https://app.hackthebox.com/challenges/Pseudo)</div>
 
-🔗 [Hack The Box Pseudo Challenge Link](https://app.hackthebox.com/challenges/Pseudo)
+<div align="center">The challenge asks whether I have enough permissions to get the flag. I had to analyze the provided files, understand the permission mechanism, and reverse engineer the application to extract the hidden flag.</div>
 
----
+<div align="center"> <img alt="Category: Reversing" src="https://img.shields.io/badge/Category-Reversing-blue" /> <img alt="Difficulty: Medium" src="https://img.shields.io/badge/Difficulty-Medium-yellow" /> </div>
 
-## 🎯 Challenge Overview
-
-**Challenge Name:** Pseudo
-**Category:** Reversing
-**Difficulty:** Medium (0 Points)
-**Objective:**
-Do you have enough permissions to get the flag?
-Analyze the provided files, understand permission mechanisms, and reverse engineer the application to extract the hidden flag.
-
----
-
-## ✅ Final Flag
+## Flag
 
 ```
 HTB{vms_4ll_th3_w4y}

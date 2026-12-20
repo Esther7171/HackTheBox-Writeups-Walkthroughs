@@ -1,21 +1,10 @@
-# Illumination HTB Challenge - Flag Writeup
+# <div align="center">[Illumination - HackTheBox challenge](https://app.hackthebox.com/challenges/Illumination)</div>
 
-🔗 [Hack The Box Illumination Challenge Link](https://app.hackthebox.com/challenges/Illumination)
+<div align="center">A junior developer had just switched to a new source control platform. I had to analyze the provided files and uncover the secret token hidden in the source control data.</div>
 
----
+<div align="center"> <img alt="Category: Forensics" src="https://img.shields.io/badge/Category-Forensics-blue" /> <img alt="Difficulty: Easy" src="https://img.shields.io/badge/Difficulty-Easy-brightgreen" /> </div>
 
-## 🎯 Challenge Overview
-
-**Challenge Name:** Illumination
-**Category:** Forensics
-**Difficulty:** Easy (0 Points)
-**Objective:**
-A Junior Developer just switched to a new source control platform.
-Can you analyze the provided files and uncover the secret token hidden within the source control data?
-
----
-
-## ✅ Final Flag
+## Flag
 
 ```
 HTB{v3rsi0n_c0ntr0l_am_I_right?}

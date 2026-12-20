@@ -1,21 +1,10 @@
-# Kernel Adventures: Part 1 HTB Challenge - Flag Writeup
+# <div align="center">[Kernel Adventures: Part 1 - HackTheBox challenge](https://app.hackthebox.com/challenges/Kernel%20Adventures%3A%20Part%201)</div>
 
-🔗 [Hack The Box Kernel Adventures: Part 1 Challenge Link](https://app.hackthebox.com/challenges/Kernel%2520Adventures%253A%2520Part%25201)
+<div align="center">SUID binaries are too vulnerable, so this challenge implements `su` in the kernel instead. I had to analyze the kernel-level code and exploit it to read the flag.</div>
 
----
+<div align="center"> <img alt="Category: Pwn" src="https://img.shields.io/badge/Category-Pwn-blue" /> <img alt="Difficulty: Medium" src="https://img.shields.io/badge/Difficulty-Medium-yellow" /> </div>
 
-## 🎯 Challenge Overview
-
-**Challenge Name:** Kernel Adventures: Part 1
-**Category:** Pwn
-**Difficulty:** Medium (0 Points)
-**Objective:**
-SUID binaries are too vulnerable, so the challenge implements `su` in the kernel.
-Analyze the kernel-level binary and exploit it to retrieve the hidden flag.
-
----
-
-## ✅ Final Flag
+## Flag
 
 ```
 HTB{C0ngr4ts_y0u_3xpl0it3d_A_D0uBlE-FeTcH}

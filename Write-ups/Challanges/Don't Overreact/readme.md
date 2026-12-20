@@ -1,21 +1,10 @@
-# Don't Overreact HTB Challenge - Flag Writeup
+# <div align="center">[Don't Overreact - HackTheBox challenge](https://app.hackthebox.com/challenges/Don't%20Overreact)</div>
 
-🔗 [Hack The Box Don't Overreact Challenge Link](https://app.hackthebox.com/challenges/Don't%2520Overreact)
+<div align="center">A fancy new application was developed with a flag hidden somewhere inside it. I had to analyze the application and inspect its code to extract the flag.</div>
 
----
+<div align="center"> <img alt="Category: Mobile" src="https://img.shields.io/badge/Category-Mobile-blue" /> <img alt="Difficulty: Very Easy" src="https://img.shields.io/badge/Difficulty-Very%20Easy-brightgreen" /> </div>
 
-## 🎯 Challenge Overview
-
-**Challenge Name:** Don't Overreact
-**Category:** Mobile
-**Difficulty:** Very Easy (0 Points)
-**Objective:**
-A fancy new web application was developed, but there’s a hidden flag waiting to be discovered.
-Analyze the application, inspect the code or inputs, and extract the flag.
-
----
-
-## ✅ Final Flag
+## Flag
 
 ```
 HTB{23m41n_c41m_4nd_d0n7_0v32234c7}

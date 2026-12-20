@@ -1,22 +1,10 @@
-# Bombs Landed HTB Challenge - Flag Writeup
+# <div align="center">[Bombs Landed - HackTheBox challenge](https://app.hackthebox.com/challenges/Bombs%20Landed)</div>
 
-🔗 [Hack The Box Bombs Landed Challenge Link](https://app.hackthebox.com/challenges/Bombs%2520Landed)
+<div align="center">In this challenge I had to reverse the provided binary and find the password it checks for. The password is submitted as the flag in the form HTB{passwordhere}.</div>
 
----
+<div align="center"> <img alt="Category: Reversing" src="https://img.shields.io/badge/Category-Reversing-blue" /> <img alt="Difficulty: Medium" src="https://img.shields.io/badge/Difficulty-Medium-yellow" /> </div>
 
-## 🎯 Challenge Overview
-
-**Challenge Name:** Bombs Landed
-**Category:** Reversing
-**Difficulty:** Medium (0 Points)
-**Objective:**
-Can you find the password?
-Enter the password as a flag in the following form:
-`HTB{passwordhere}`
-
----
-
-## ✅ Final Flag
+## Flag
 
 ```
 HTB{younevergoingtofindme}

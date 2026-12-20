@@ -1,19 +1,10 @@
-# DebugMe HTB Challenge - Flag Writeup
+# <div align="center">[DebugMe - HackTheBox challenge](https://app.hackthebox.com/challenges/Debugme)</div>
 
-🔗 [Hack The Box DebugMe Challenge Link](https://app.hackthebox.com/challenges/Debugme)
+<div align="center">A developer released a Windows binary claiming it is super secure and really hard to debug. I had to analyze the binary, get past its anti-debugging tricks and extract the flag.</div>
 
----
+<div align="center"> <img alt="Category: Reversing" src="https://img.shields.io/badge/Category-Reversing-blue" /> <img alt="Difficulty: Medium" src="https://img.shields.io/badge/Difficulty-Medium-yellow" /> </div>
 
-## 🎯 Challenge Overview
-
-**Challenge Name:** DebugMe
-**Category:** Windows Binary Exploitation / Reverse Engineering
-**Difficulty:** Medium
-**Objective:**
-A developer has released a Windows binary claiming it is *super secure and really hard to debug*. Your task is to analyze the binary, bypass anti-debugging techniques, and extract the HTB flag.
-
-
-## ✅ Final Flag
+## Flag
 
 ```
 HTB{Tr0lling_Ant1_D3buGGeR_trickz_R_fun!}
